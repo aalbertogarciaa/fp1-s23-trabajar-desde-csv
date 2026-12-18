@@ -8,5 +8,5 @@ class Partida:
 
     jugador: str   # nombre de quien juega
     puntos: int    # entre 0 y 9999
-    fecha: date    # el día que se jugó
+    fecha: date    # el día que se jugó (año/mes/día)
     duracion: int  # en segundos, mayor que 0
